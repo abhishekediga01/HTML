@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="password">Enter Password:</label>
+
+    <input type ="password" placeholder="Enter Password" minlength="8" maxlength="12" accept="[a-ZA-Z0-9]"><br><br>
+    <label for="number"> Enter number :</label>
+    <input type=" number" placeholder="Enter number" ><br><br>
+    <label>Choose color : </label>
+    <input type="color"><br><br>
+    <label for="date">Enter Date: </label>
+    <input type="date" ><br><br>
+    <label for="datetime">Enter Datetime</label>
+    <input type="datetime"><br><br>
+    <label for="datetime">Enter Datetime-current time :</label>
+    <input type="datetime-local"><br><br>
+    <label for="url">Enter Url: </label>
+    <input type="url"><br><br>
+    <label for="datetime">Enter Datetime</label>
+    <input type="datetime"><br><br>
+    <!-- Creating check box -->
+     <p> Choose your skills :</p>
+     <input type="checkbox" id="HTML"/><label for="Springs "> Html </label>
+     <input type="checkbox" id="css"/><label for="Springs "> css </label>
+     <input type="checkbox" id="js"/><label for="Springs "> js </label>
+     <input type="checkbox" id="java"/><label for="Springs "> java </label>
+     <input type="checkbox" id="Springs"/><label for="Springs "> Springs </label>
+     <input type="checkbox" id="jdbc"/><label for="Springs "> JDBC </label>
+     <input type="checkbox" id="hibernet"/><label for="Spring "> Hibernet</label>
+     <!-- creating radio box -->
+      <p> Select job domain:</p>
+      <input type="radio" name="domain" id=""><label for="">java Development</label>
+      <input type="radio" name="domain" id=""><label for="">java testing</label>
+      <input type="radio" name="domain" id=""><label for="">python development</label>
+      <input type="radio" name="domain" id=""><label for="">python testing</label>
+      <input type="radio" name="domain" id=""><label for="">.Net Development</label>
+      <input type="radio" name="domain" id=""><label for="">java Development</label>
+      <input type="radio" name="domain" id=""><label for="">php Development</label>
+      <!-- drop down menu  /combo box -->
+       <p> choose your year of pass-out </p>
+       <select name=" "id="">
+        <option value="" hidden>---choose here-----</option>
+        <option value="" selected>2026</option>
+        <option value="">2025</option>
+        <option value="" >2024</option>
+        <option value="">2023</option>
+        <option value="">2023</option></2023>
+        <script>
+            const dropDown = doccument.querySelector("select")
+            let yearNow = new Date().getFullYear()
+            let valueYear = yearNow
+            for(let i=0;i<=10;i++){
+                dropDown.innerHTML += `<option value=${valueYear--}>${yearNow--}</option>`
+            }
+        </script>
+        <!-- Text area  -->
+        <textarea name="" id="" cols="30" rows="10" placeholder="Whats in your mind" maxlength="200"> </textarea>
+       </select>
+
+
+        
+    
+    
+</body>
+</html>
+<!-- 
+FORM:
+->used to collect information from the user 
+-> text data
+-> password
+-> Number ,mail,date ,time,files,color
+-> Conrol - button,checkbox,radio button,dropdown menu
+-> Syntax:
+<form action=" " methods=" ">
+    --Form elements--
+</form> 
+-> form elements
+ 1. <input> - Accept all types of data from the user ,by changing the type attribute.
+   <input type =" " id=" " name=" ">
+   =>Single element,inline
+   =>Data from the user is known as value
+2. <label> - used to identify the purpose  of input field
+    <label for="uName"> Enter Username:</label>
+    <input type="text" id="uname" placeholder="username" value=" " minlength="8" maxlength="12" accept="[a-zA-Z0-9]"><br> <br>   
+  -->

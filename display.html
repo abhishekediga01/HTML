@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: aliceblue;
+        }
+        section{
+            background-color: azure;
+            height: fit-content;
+            width: 50%;
+            margin: auto;
+            margin-bottom: 10%;
+        }
+        section>.box{
+            height: 150px;
+            width: 150px;
+            box-shadow: 0px 0px 10px 5px 
+            rgba(0,0,0,0.566) inset;
+            display: block;
+            margin: auto;
+        }
+        section>.box:first-child{
+            background-color: aquamarine;
+
+        }
+        section>.box:nth-child(2){
+            background-color: darkcyan;
+        }
+        section>.box:nth-child(3){
+            background-color: brown;
+        }
+        .item-1{
+            height: 150px;
+            width: 150px;
+            box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.566) inset;
+            background-color: blueviolet;
+            display: none;
+        }
+        span{
+            display: inline;
+            background-color: aquamarine;
+            height: 100px;
+            width:100px;
+
+        }
+        .wrapper>.box{
+            height:150px;
+            width:150px;
+            background-color: antiquewhite;
+            box-shadow: 0px 0px 10px 5px rgba;
+        }
+    </style>
+</head>
+<body>
+    <!-- display block  -->
+    <section>
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+        <div class="box">Box 4</div>
+    </section>
+    <!-- display none  -->
+    <section>
+        <div class="item-1"></div>
+
+    </section>
+     <!-- inline  -->
+      <span>Jspiders</span>
+      <span>BTM</span>
+      <span>Bengluru</span>
+      <hr/>
+      <div class="wrapper">
+        <div class="box">Wrapper box</div>
+        <div class=""box> Warpper box </div>
+        <div class="box"> Warpper box </div>
+      </div>
+    
+</body>
+</html>
+ <!-- Display property defines diplaying behaviour of html element 
+  types of display 
+  1) Block- 
+  2) None
+  3) Inline
+  4) inline-block
+  5) flex
+  6) grid 
+      Block 
+       -> deafult for some html elements 
+       -> consumes whole width of window
+       -> Always starts with new line
+       -> height and width 
+       sysntax
+       selector{
+       display:
+
+       Inline
+       * Display element as inline element
+       * height and width wont effect
+
+       Inline-block
+       * elements displayed in same line side by side
+       * can apply height and width 
+       
+       }  -->

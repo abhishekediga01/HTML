@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Task Layout</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        header img {
+            width: 50px;
+            margin-right: 10px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 15px;
+            padding: 15px;
+        }
+
+        .box {
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 8px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 80px;
+            object-fit: cover;
+        }
+
+        video {
+            width: 100%;
+        }
+
+        iframe {
+            width: 100%;
+            height: 200px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 5px;
+            text-align: center;
+        }
+
+        .about {
+            text-align: justify;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" alt="Logo">
+    <h2>Subject</h2>
+</header>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="box">
+        <h3>Gallery</h3>
+        <div class="gallery">
+            <img src="img1.jpg">
+            <img src="img2.jpg">
+            <img src="img3.jpg">
+            <img src="img4.jpg">
+            <img src="img5.jpg">
+            <img src="img6.jpg">
+            <img src="img7.jpg">
+            <img src="img8.jpg">
+        </div>
+
+        <h3>About</h3>
+        <p class="about">
+            This is a sample about section. You can write your content here.
+            The text is aligned in justified format as shown in the design.
+        </p>
+    </div>
+
+    <!-- MIDDLE -->
+    <div class="box">
+        <h3>Videos</h3>
+        <video controls>
+            <source src="video1.mp4" type="video/mp4">
+        </video>
+
+        <video controls>
+            <source src="video2.mp4" type="video/mp4">
+        </video>
+
+        <h3>Audio</h3>
+        <audio controls>
+            <source src="audio.mp3" type="audio/mp3">
+        </audio>
+
+        <h3>Iframe</h3>
+        <iframe src="https://www.youtube.com/embed/tgbNymZ7vqY"></iframe>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="box">
+        <h3>Table</h3>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Marks</th>
+            </tr>
+            <tr>
+                <td>Abhi</td>
+                <td>90</td>
+            </tr>
+            <tr>
+                <td>Ravi</td>
+                <td>85</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>

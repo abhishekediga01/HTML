@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: snow;
+        }
+        form{
+            background-color: aliceblue;
+            width: fit-content;
+            padding: 15px;
+        }
+        label,input{
+            display: block;
+            height: 40px;
+            width: 350px;
+            margin: 10px 0px;
+        }
+        span{
+            display: none;
+            /* display block  */
+            text-align: center;
+            color: orangered;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <span> user not found </span>
+        <label for="">Username</label>
+        <input type="text" id="uName">
+        <label for="">Password</label>
+        <input type="password" name="" id="">
+        <input type="submit" value="Login">
+    </form>
+    <script>
+        document.querySelector("form").onsubmit=(event) =>{
+            event.preventDefault()
+            let Username = document.querySelector
+            ("#uName").value 
+            const errEle = document.querySelector("span")
+            if(Username == "Jspiders"){
+                errEle.style.display ="none"
+            }
+            else{
+                errEle.style.display = "block"
+            }
+        }
+    </script>
+    
+</body>
+</html>

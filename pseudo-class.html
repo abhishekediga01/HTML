@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .links>a{
+            text-decoration: none;
+            display: block;
+            font-size: 3rem;
+            line-height: 70px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        .links>a:link{
+            color: brown;
+
+
+        }
+        .links>a:active{
+            color: blueviolet;
+
+        }
+        .links>avisited{
+            color: aqua;
+        }
+        .links>a:hover{
+            color: aliceblue;
+            font-size: 5rem;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            text-shadow: 5px 5px 0px 
+            black;
+        }
+        button{
+            height: 65px;
+            width: 400px;
+            font-size : 1.5rem;
+            border: none;
+            background:linear-gradient(25deg,lime,indigo) ;
+            outline: 4px indigo solid;
+            color: aliceblue;
+            outline-offset: 8px;
+            border-radius: 15px;
+        }
+        button:hover{
+            transition: all 400ms ease;
+            outline: 4px white solid;
+            outline-offset: -10px;
+            margin-left: 20%;
+        }
+        input{
+            height:50px ;
+            width:450px;
+            margin-left:20% ;
+            margin-top: 20%;
+            font-size: 1.5rem;
+            border-radius: 100px;
+            border: 0.5px solid gray;
+        }
+        input:focus{
+            background-color: aliceblue;
+            width: 450px;
+            transition: all 1s ease-in;
+        }
+        .parent>h1:first-child{
+            color: brown;
+        }
+        .parent>h1:last-child{
+            color: blue;
+        }
+        .parent>h1:nth-child(3n){
+            color: aliceblue;
+            text-shadow: 5px 5px black;
+            font-size: 3rem;
+            font-family: 'Times New Roman', Times, serif;
+
+
+
+        }
+        .wrapper{
+            height: 50vh;
+            width: 100%;
+            background-color: aliceblue;
+            margin-top: 5%;
+            display: flex;
+        }
+        .wrapper>.card{
+            height: 100%;
+            width: 350px;
+            background-color:rgb(red, green, blue) ;
+            display: inline-block;
+            margin: 0px 10px;
+            border:0.5px solid gray ;
+            border-radius: 15px;
+            box-shadow: 0px 0px  5px 5px rgba(120, 120, 120, 0.621)inset,10px 10px 20px rgba(0, 0, 0, 0.4);
+
+        }
+    </style>
+</head>
+<body>
+    <div class="links">
+    <a href="https://www.google.com">google</a>
+    <a href="https://www.Instgram.com">Instgram</a>
+    <a href="https://www.facebook.com">facebook</a>
+
+    <a href="https://www.linkedin.com">Linkedin</a>
+    <a href="https://www.youtube.com">youtube</a>
+    <a href="https://www.snpchat.com">snpchat</a>
+    <a href="https://www.twitter.com">twitter</a>
+    </div>
+    <button margin="center">   click here  </button>
+    <input type="text" name="" id="">
+    <div class="parent">
+        <h1>This is the first child</h1>
+         <h1>This is the 2nd child</h1>
+          <h1>This is the 3rd child</h1>
+           <h1>This is the 4th child</h1>
+            <h1>This is the 5th child</h1>
+             <h1>This is the 6th child</h1>
+              <h1>This is the 7th child</h1>
+               <h1>This is the 8th child</h1>
+                <h1>This is the 9th child</h1>
+                 <h1>This is the 10th child</h1>
+                  <h1>This is the 11 child</h1>
+    </div>
+    <div class="wrapper">
+        <div class="card">
+            <img src="" alt=""><br>
+            <strong>Red tomoto</strong><br>
+            <p>price:$#837;35/kg</p>
+            <span>Available</span>
+        </div>
+        <div class="card">
+             <img src="" alt=""><br>
+            <strong>Red tomoto</strong><br>
+            <p>price:$#837;35/kg</p>
+            <span>Available</span>
+        </div>
+        <div class="card">
+             <img src="" alt=""><br>
+            <strong>Red tomoto</strong><br>
+            <p>price:$#837;35/kg</p>
+            <span>Available</span>
+        </div>
+        <div class="card">
+             <img src="" alt=""><br>
+            <strong>Red tomoto</strong><br>
+            <p>price:$#837;35/kg</p>
+            <span>Available</span>
+        </div>
+        <div class="card">
+             <img src="" alt=""><br>
+            <strong>Red tomoto</strong><br>
+            <p>price:$#837;35/kg</p>
+            <span>Available</span>
+        </div>
+    </div>
+    
+    
+    
+    
+    
+    
+</body>
+</html>
+<!-- pseudo-class 
+  * used to change the whole html element
+  * types 
+  1) Link- unvisited link
+  2) Active - show the active state
+  3) visited - visited link
+  4) hover
+  5) focus
+  6) first child
+  7) last-child
+  8) nth-child
+  9) nth-child(odd/even)
+  10) 
+  11)
+  12)checked -->

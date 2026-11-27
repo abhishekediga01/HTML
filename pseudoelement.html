@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+            color: aliceblue;
+        }
+        .heading{
+            color: snow;
+            text-align: center;
+            font-size:7rem ;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        .heading::first-letter{
+            color: brown;
+            font-size: 8rem;
+        }
+        .para{
+            color: blueviolet;
+        }
+        .new-style::before{
+            content: "❤️🏆";
+        }
+        .new-style::after{
+            content: "Bengluru";
+            color: aquamarine;
+        }
+        h2{
+            display: inline-block;
+            position: relative;
+        }
+        h2::before{
+            content: "";
+            height: 5px;
+            width: 100%;
+            display: inline-block;
+            background-color: brown;
+            position: absolute;
+            bottom: 0;
+            border-radius: 20px;
+        }
+        h2:hover::before{
+            width: 100%;
+            transition: all 0.7s;
+            ease-in-out;
+        }
+        p::selection{
+            background-color: seagreen;
+            color: aqua;
+        }
+        li::marker{
+            content: "➡️";
+
+        }
+        input::placeholder{
+            color: rgba(220, 20, 60, 0.557);
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="heading"> Jspiders BTM </h1>
+    <p class="para">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iste quasi rem sint itaque quidem quo exercitationem enim similique, est laboriosam quia iusto aliquam labore odio officiis dignissimos aspernatur adipisci. Mollitia!</p>
+    <h1 class="heading new-style">  Jspiders BTM   </h1>
+    <h2 class="heading" align="center">Jspiders BTM</h2><br>
+    <ul><li>Item</li>
+        <li>Item</li>
+        <li>Item</li>
+        <li>Item</li>
+        <li>Item</li>
+        <li>Item</li>
+    </ul>
+    <input type="text" name="" id="" placeholder="Start typing.....">
+    
+</body>
+</html>
+<!-- pseudo -element 
+ * selects html elements part by part to apply css property
+ *sysntax
+  select: : pseudo-element{
+  //css prop } 
+  *Types 
+  1) first-letter
+  2)first-line
+  3) before
+  4) after 
+  5) slection
+  6)marker
+  7)placeholder-->
